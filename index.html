@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo HTML</title>
+</head>
+
+
+<body>
+
+    <!-- Barre de navigation -->
+   <header>
+       <nav>
+             <ul>
+                <li>Acceuil</li>
+                <li>A propos</li>
+                <li>Nos Menus</li>
+                <li>Temoignages</li>
+                <li>Contact</li>
+             </ul>
+       </nav>
+   </header>
+    
+   <!-- Section Accueil -->
+    <section>
+        <h2>Bienvenue au restaurant</h2>
+        <p>Le bon gout chez nous</p>
+        <img src="./images/img1.jpg" alt="image" width="150px">
+    </section>
+
+    <!-- Section A propos -->
+     <section>
+     <h2>A propos de nous</h2>
+     <p>Notre restaurant offre une experience culinaire inoubliable</p>
+     <img src="images/img2.jpg" alt="image" width="150px">
+    </section>
+
+
+    <!-- Section Nos Menus -->
+     <section>
+        <h2>Nos Menus</h2>
+        <p>Decouvrez notre large selection de plats gastronomiques</p>
+        <h3>Liste des plats:</h3>
+          <ul>
+            <li>Thiebou Dieune</li>
+            <li>Yassa Poulet</li>
+            <li>CousCous</li>
+          </ul>
+          <h3>Menu dejeuner</h3>
+          <ol>
+             <li>Foie</li>
+             <li>viande</li>
+             <li>Hamburger</li>
+          </ol>
+          <table border="1">
+               <tr>
+                    <th>Plat</th>
+                    <th>Prix</th>
+               </tr>
+               <tr>
+                    <td>Thiebou Dieune</td>
+                    <td>5000 FCFA</td>
+               </tr>
+                <tr>
+                      <td>Yassa Poulet</td>
+                      <td>4500 FCFA</td>
+                </tr>
+                <tr>
+                      <td>Couscouss</td>
+                      <td>3500 FCFA</td>
+                </tr>
+          </table>
+     </section>
+
+     <!-- section temoignages -->
+ <section>
+     <h2>Ce que disent nos clients</h2>
+     <p>"Un repas exceptionnel avec un service impeccable!" - Aissatou D.</p>
+     <p>"L'ambiance est chaleureuse et les plats sont delicieux." - Mamadou S.</p>
+</section>
+      <!-- Section contact -->
+       <section>
+        <h2>Contact</h2>
+        <p>Si vous avez des questions ou souhaitez reserver une table, contactez-nous via le formulaire</p>
+        <form>
+            <label for="name">Nom:</label>
+            <input type="text" id="name " name="name">
+            <br>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <br>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message"></textarea>
+            <input type="submit" value="Envoyer">
+
+        </form>
+       </section>
+</body>
+<footer>&copy; 2025 RESTAURANT GOMYCODE</footer>
+</html>
